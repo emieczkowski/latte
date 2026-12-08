@@ -1,5 +1,5 @@
 # LATTE
-Official implementation of LATTE from "Improving the Efficiency of Language Agent Teams with Adaptive Task Graphs"
+Official implementation of LATTE from [Improving the Efficiency of Language Agent Teams with Adaptive Task Graphs](https://openreview.net/pdf?id=sjSjyEGmnu) (NeurIPS 2026).
 
 ## Setup
 
